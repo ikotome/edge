@@ -272,24 +272,34 @@ body {
 
     table {
         border-collapse: collapse;
-        width: 100%;
+        width: auto;        // 内容に合わせた幅
+        max-width: 100%;    // カードからはみ出さない
         margin: 2rem 0;
-        font-size: .85rem;
-        display: block;
-        overflow-x: auto;
+        font-size: .88rem;
         border-top: $entry-border-width solid $border-strong;
         border-bottom: $entry-border-width solid $border-strong;
     }
 
     table th,
     table td {
-        padding: .75rem 1rem .75rem 0;
+        padding: .7rem 1rem;
         text-align: left;
+        &:first-child {
+            padding-left: 0;
+        }
     }
 
-    table tr + tr td,
-    table tr + tr th {
-        border-top: $entry-border-width solid $border-strong;
+    /* ヘッダ行は太線で区切る */
+    table thead th,
+    table tr:first-child th {
+        border-bottom: $entry-border-width solid $border-strong;
+        font-weight: 700;
+    }
+
+    /* データ行の間は細い線で区切る（全幅で揃う） */
+    table tbody tr + tr td,
+    table tbody tr + tr th {
+        border-top: 1px solid $border;
     }
 
     blockquote {
