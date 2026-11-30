@@ -342,18 +342,41 @@ body {
         margin: 3rem auto;
     }
 
+    /* 目次ボックス */
     .table-of-contents {
-        padding: 1.5rem 0;
-        margin: 2rem 0;
-        border-top: $entry-border-width solid $border-strong;
-        border-bottom: $entry-border-width solid $border-strong;
+        list-style: none;
+        margin: 2.4rem 0;
+        padding: 1.4rem 1.6rem;
+        background: #f5f5f5;
+        border-radius: 16px;
+        font-size: .88rem;
+        line-height: 1.5;
+        /* 「目次」ラベル */
+        &::before {
+            content: "目次";
+            display: block;
+            margin-bottom: .9rem;
+            font-size: .68rem;
+            font-weight: 700;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+            color: $text-muted;
+        }
+        a {
+            color: $text;
+            text-decoration: none;
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+        li {
+            margin: .35rem 0;
+        }
+        /* 入れ子（h2以降）はインデント・ポチなし */
         ul {
             list-style: none;
-            margin: 0;
+            margin: .35rem 0 0 1.1rem;
             padding: 0;
-        }
-        li + li {
-            margin-top: .4rem;
         }
     }
 }
