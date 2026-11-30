@@ -572,6 +572,7 @@ body {
         font-family: $font-family-base;
     }
     .id a {
+        font-size: 1rem;
         font-weight: 700;
         text-decoration: none;
         color: $text;
@@ -584,6 +585,24 @@ body {
             &:last-child {
                 margin-bottom: 0;
             }
+        }
+    }
+
+    /* 1カラム（縦長）時はアイコンと情報を横並びにして幅を活かす */
+    @media (max-width: 991px) {
+        .hatena-module-body {
+            flex-direction: row;
+            flex-wrap: wrap;
+            align-items: center;
+            column-gap: 1.4rem;
+            row-gap: .8rem;
+        }
+        .profile-icon {
+            width: 84px;
+            height: 84px;
+        }
+        .id a {
+            font-size: 1.25rem;
         }
     }
 }
@@ -623,6 +642,14 @@ body {
     .urllist-entry-body {
         margin-top: .3em;
         font-size: .8rem;
+    }
+
+    /* 縦1カラム（サイドバーが全幅）のとき、複数列で埋める */
+    @media (max-width: 991px) {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        column-gap: 2rem;
+        border-top: none;
     }
 }
 
