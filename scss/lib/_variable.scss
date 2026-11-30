@@ -1,29 +1,30 @@
 // Variables
 
 // Font
-$font-family-base: 'Helvetica Neue', 'Helvetica', 'Arial', 'Hiragino Kaku Gothic Pro', 'Meiryo', 'MS PGothic';
+$font-family-base: "M PLUS Rounded 1c", "Hiragino Maru Gothic ProN", "Helvetica Neue", "Arial", "Meiryo", sans-serif;
 $font-family-monospace: 'Monaco', 'Consolas', 'Courier New', Courier, monospace, sans-serif;
 
 // Background color
-$background: #f6f6f6;
-$surface: #f6f6f6;
+$background: #0d0d0d;   // ページ背景（黒）
+$surface: #ffffff;      // カード背景（白）
 
 // text color
-$text: #111111;
+$text: #0f0f0f;         // 白カード上の文字
 $text-strong: #000000;
-$text-muted: #777777;
+$text-muted: #8f8f8f;
 $text-header: #111111;
+$text-on-dark: #ffffff; // 黒背景上の文字
 
 // link
 $link: $text;
 $hover: $text-strong;
 
 // border
-$border: #dcdcdc;
-$border-strong: #111111;
-$sidebar-radius: 18px;
+$border: #ececec;          // 白カード内の淡い区切り線
+$border-strong: #111111;   // ピル・強調ボーダー
+$sidebar-radius: 24px;
 $entry-border-width: 2px;
-$entry-radius: 24px;
+$entry-radius: 28px;
 
 // Layout tokens
 $max-width: 1200px;
