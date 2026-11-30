@@ -731,20 +731,43 @@ body {
     text-align: center;
 }
 .page-archive {
+    /* 見出し（黒背景の上）を明色に */
+    .archive-heading,
+    .archive-header-category {
+        color: $text-on-dark;
+        font-size: 1rem;
+        font-weight: 700;
+        letter-spacing: .04em;
+        margin: 0 0 1.6rem;
+    }
+    /* 各記事を白カードに */
     .archive-entry {
-        margin-left: auto;
-        margin-right: auto;
+        margin: 0 0 1.2rem;
         line-height: 1.4;
-        padding: 1.5rem 0;
-        border-top: 1px solid $border;
+        padding: 1.6rem 1.8rem;
+        background: $surface;
+        border: none;
+        border-radius: $sidebar-radius;
         &:first-of-type {
             border-top: none;
         }
     }
+    .archive-date {
+        font-size: .72rem;
+        letter-spacing: .12em;
+        a {
+            color: $text;
+            text-decoration: none;
+        }
+    }
     .entry-title {
-        margin: .3em auto;
+        margin: .3em 0;
         font-size: 1.1rem;
         font-weight: 700;
+        a {
+            color: $text;
+            text-decoration: none;
+        }
     }
     .entry-thumb {
         width: 80px;
